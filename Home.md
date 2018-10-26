@@ -1,6 +1,7 @@
 [![Travis (.org)](https://img.shields.io/travis/simple-template/pandoc.svg)](https://travis-ci.org/simple-template/pandoc)
 [![GitHub issues](https://img.shields.io/github/issues/simple-template/pandoc.svg)](https://github.com/simple-template/pandoc/issues)
 [![GitHub stars](https://img.shields.io/github/stars/simple-template/pandoc.svg)](https://github.com/simple-template/pandoc/stargazers)
+[![GitHub last commit](https://img.shields.io/github/last-commit/simple-template/pandoc.svg)](https://github.com/simple-template/pandoc/commits/master)
 [![GitHub license](https://img.shields.io/github/license/simple-template/pandoc.svg)](https://github.com/simple-template/pandoc/blob/master/LICENSE)
 
 Demo: <https://st.argp.in/pandoc/>
