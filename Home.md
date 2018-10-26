@@ -63,6 +63,51 @@ of the file are directly pasted in `header` tag above `h1` tag. To change the
 links you can directly edit the file. After editing the file if you will run
 `make`, it will automatically update all of the *HTML* files.
 
+## CI/CD
+
+If you want to use CI/CD services to generate the static site automatically,
+you can use the [Pandoc docker](https://github.com/ankitrgadiya/docker-pandoc) image I maintain.  It is
+configured to work well with this project.
+
+```yaml
+# Sample Gitlab CI
+image: ankitrgadiya/pandoc
+
+pages:
+  script:
+  - make all
+  - mv html public
+  artifacts:
+    paths:
+    - public
+  only:
+  - master
+```
+```yaml
+# Sample Travis CI
+sudo: required
+
+services:
+  - docker
+
+before_install:
+- docker pull ankitrgadiya/pandoc
+
+script:
+- |
+  docker run \
+  -v $TRAVIS_BUILD_DIR:/dir \
+  -it ankitrgadiya/pandoc \
+  /bin/sh -c "cd dir && make"
+deploy:
+    - provider: pages
+      skip-cleanup: true
+      github-token: $GITHUB_TOKEN
+      local-dir: html
+      on:
+        branch: master
+```
+
 ## Links
 
 * [Caddy](https://caddyserver.com/)
