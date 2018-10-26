@@ -78,4 +78,4 @@ License.
 
 ## See Also
 
-* [Simple Template](/simple-template/index.html)
+* [Simple Template](https://st.argp.in)
